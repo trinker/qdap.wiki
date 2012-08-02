@@ -1,9 +1,8 @@
-#Import Microsoft Word Transcript Into R
-====
+##Import Microsoft Word Transcript Into R
 
-The following video demonstrates how to clean a Microsoft Word based transcript and read it into R.
+###The following video demonstrates how to clean a Microsoft Word based transcript and read it into R.
 
-## Some rich text characters to be aware of include:
+### Some rich text characters to be aware of include:
 <!-- html table generated in R 2.15.1 by xtable 1.7-0 package -->
 <!-- Wed Aug 01 22:18:52 2012 -->
 <TABLE border=1>
@@ -17,9 +16,13 @@ The following video demonstrates how to clean a Microsoft Word based transcript 
   <TR> <TD align="right"> 7 </TD> <TD> em dash </TD> <TD> — </TD> <TD> ... </TD> </TR>
    </TABLE>
 
-## R code used in the video
+### R code used in the video
 ```r
 library(qdap);library(gdata)  
+
+##Cleaning Transcript Data Imported Into R for qdap
+
+###The following video demonstrates how to clean a transcript data set for qdap.
 
 #doc is dependant on the name of the researcher's document
 doc <- "TCH 7 Pre-data Les 2,  Year 1, 1-15-09.csv"                                   #this changes each time
@@ -50,9 +53,8 @@ x <- c("Mrs.", "Ms.", "Mr.", "www.", ".com")                                    
 dat1$dialogue <- mgsub(c(x, tolower(x)), c("Misses", "Miss", "Mister",  
      "www dot ", " dot com"), dat1$dialogue, fixed=TRUE)
 dat1s <- sentSplit(dat1, "dialogue")                                              #splot TOT into sentences and stem                                                 
-dat1s$time <- rep(time, nrow(dat1s))                                              #provide a time column for the merged data 
-truncdf(dat1s[nchar(as.character(dat1s$dialogue)) < 3, ] )
 
 #SANITY CHECKS
+truncdf(dat1s[nchar(as.character(dat1s$dialogue)) < 3, ] )
 truncdf(dat1s, 50)
 ```
