@@ -8,13 +8,13 @@
 <!-- Wed Aug 01 22:18:52 2012 -->
 <TABLE border=1>
 <TR> <TH>  </TH> <TH> name </TH> <TH> rich.char </TH> <TH> replace </TH>  </TR>
-  <TR> <TD align="right"> 1 </TD> <TD> ellipsis </TD> <TD> … </TD> <TD> ... </TD> </TR>
+  <TR> <TD align="right"> 1 </TD> <TD> ellipsis </TD> <TD> … </TD> <TD> ... or (pause)</TD> </TR>
   <TR> <TD align="right"> 2 </TD> <TD> left curly quote </TD> <TD> “ </TD> <TD>  </TD> </TR>
   <TR> <TD align="right"> 3 </TD> <TD> right curly quote </TD> <TD> ” </TD> <TD>  </TD> </TR>
   <TR> <TD align="right"> 4 </TD> <TD> left curly apostrophe </TD> <TD> ‘ </TD> <TD> ' </TD> </TR>
   <TR> <TD align="right"> 5 </TD> <TD> right curly apostophe </TD> <TD> ’ </TD> <TD> ' </TD> </TR>
-  <TR> <TD align="right"> 6 </TD> <TD> en dash </TD> <TD> – </TD> <TD> ... </TD> </TR>
-  <TR> <TD align="right"> 7 </TD> <TD> em dash </TD> <TD> — </TD> <TD> ... </TD> </TR>
+  <TR> <TD align="right"> 6 </TD> <TD> en dash </TD> <TD> – </TD> <TD> ... or (pause)</TD> </TR>
+  <TR> <TD align="right"> 7 </TD> <TD> em dash </TD> <TD> — </TD> <TD> ... or (pause)</TD> </TR>
    </TABLE>
 
 ### R code used in the clean and import video
