@@ -41,7 +41,8 @@ left.just(htruncdf(dat1, 15, 80), 2)
 library(qdap);library(gdata)  
         
 dat1 <- read.csv(doc, header=FALSE,  strip.white = TRUE, sep=",", 
-    as.is=FALSE, na.strings= " ")                                                         
+    as.is=FALSE, na.strings= " ")    
+                                                     
 colnames(dat1) <- c("person", "dialogue")                                         #rename the columns
 is.blank <- function(x)x %in% c("", " ", "   ")                                   #function for finding blank cells
 dat1 <- dat1[!apply(apply(dat1, 2, is.blank), 1, all), ]                          #select non blank cases
