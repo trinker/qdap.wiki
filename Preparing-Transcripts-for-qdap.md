@@ -40,10 +40,12 @@ examp2 <- examp2 <- structure(list(person = structure(c(1L, 2L, 1L, 3L), .Label 
     "Agreed. {is so much fun}")), .Names = c("person", "text"), row.names = c(NA, 
     -4L), class = "data.frame")    
 
-examp2                                                                                                                                                          
+examp2                                                              
 bracketX(examp2$text, 'square')  
 bracketX(examp2$text, 'curly')  
-bracketX(examp2$text)                                                                                                                                       
+bracketX(examp2$text)  
+                                              
+examp2                                              
 bracketXtract(examp2$text, 'square')  
 bracketXtract(examp2$text, 'curly')  
 bracketXtract(examp2$text)  
