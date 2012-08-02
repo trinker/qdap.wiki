@@ -16,7 +16,7 @@
   <TR> <TD align="right"> 6 </TD> <TD> en dash </TD> <TD> – </TD> <TD> ... or (pause)</TD> </TR>
   <TR> <TD align="right"> 7 </TD> <TD> em dash </TD> <TD> — </TD> <TD> ... or (pause)</TD> </TR>
    </TABLE>
-###bracket types that `bracketX` and `bracketXtract` can parse:
+###Bracket types that `bracketX` and `bracketXtract` can parse:
 <!-- html table generated in R 2.15.1 by xtable 1.7-0 package -->
 <!-- Wed Aug 01 23:11:00 2012 -->
 <TABLE border=1>
