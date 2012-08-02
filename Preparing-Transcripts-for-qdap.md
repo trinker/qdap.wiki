@@ -16,13 +16,9 @@
   <TR> <TD align="right"> 7 </TD> <TD> em dash </TD> <TD> — </TD> <TD> ... </TD> </TR>
    </TABLE>
 
-### R code used in the video
+### R code used in the clean and import video
 ```r
 library(qdap);library(gdata)  
-
-##Cleaning Transcript Data Imported Into R for qdap
-
-###The following video demonstrates how to clean a transcript data set for qdap.
 
 #doc is dependant on the name of the researcher's document
 doc <- "TCH 7 Pre-data Les 2,  Year 1, 1-15-09.csv"                                   #this changes each time
@@ -35,6 +31,12 @@ htruncdf(dat1, 15, 80)
 htruncdf(dat1)
 left.just(htruncdf(dat1, 15, 80), 2)
 ```
+
+##Cleaning Transcript Data Imported Into R for qdap
+
+###The following video demonstrates how to clean a transcript data set for qdap.
+
+### R code used in the cleaning for qdap video
 ```r
 library(qdap);library(gdata)  
         
