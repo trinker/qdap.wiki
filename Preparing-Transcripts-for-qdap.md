@@ -32,7 +32,24 @@ htruncdf(dat1, 15, 80)
 htruncdf(dat1)
 left.just(htruncdf(dat1, 15, 80), 2)
 ```
+The `bracketX` and `bracketXtract` functions
+```r
+examp2 <- examp2 <- structure(list(person = structure(c(1L, 2L, 1L, 3L), .Label = c("bob", 
+    "greg", "sue"), class = "factor"), text = c("I love chicken [unintelligible]!", 
+    "Me too! (laughter) It's so good.[interupting]", "Yep it's awesome {reading}.", 
+    "Agreed. {is so much fun}")), .Names = c("person", "text"), row.names = c(NA, 
+    -4L), class = "data.frame")    
 
+examp2                                                                                                                                                          
+bracketX(examp2$text, 'square')  
+bracketX(examp2$text, 'curly')  
+bracketX(examp2$text)                                                                                                                                       
+bracketXtract(examp2$text, 'square')  
+bracketXtract(examp2$text, 'curly')  
+bracketXtract(examp2$text)  
+
+paste2(bracketXtract(examp2$text, 'curly'), " ")
+```
 ##Cleaning Transcript Data Imported Into R for qdap
 
 ###The following video demonstrates how to clean a transcript data set for qdap.
