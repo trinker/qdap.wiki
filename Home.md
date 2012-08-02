@@ -1,4 +1,4 @@
-# qdap Help Pages
+#3 qdap Help Pages
 
 Welcome to the `qdap` help pages.  Here are a list of help pages.
 
