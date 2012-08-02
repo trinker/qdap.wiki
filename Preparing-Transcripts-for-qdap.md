@@ -7,24 +7,24 @@
 <!-- html table generated in R 2.15.1 by xtable 1.7-0 package -->
 <!-- Wed Aug 01 22:18:52 2012 -->
 <TABLE border=1>
-<TR> <TH>  </TH> <TH> name </TH> <TH> rich.char </TH> <TH> replace </TH>  </TR>
-  <TR> <TD align="right"> 1 </TD> <TD> ellipsis </TD> <TD> … </TD> <TD> ... or (pause)</TD> </TR>
-  <TR> <TD align="right"> 2 </TD> <TD> left curly quote </TD> <TD> “ </TD> <TD>  </TD> </TR>
-  <TR> <TD align="right"> 3 </TD> <TD> right curly quote </TD> <TD> ” </TD> <TD>  </TD> </TR>
-  <TR> <TD align="right"> 4 </TD> <TD> left curly apostrophe </TD> <TD> ‘ </TD> <TD> ' </TD> </TR>
-  <TR> <TD align="right"> 5 </TD> <TD> right curly apostophe </TD> <TD> ’ </TD> <TD> ' </TD> </TR>
-  <TR> <TD align="right"> 6 </TD> <TD> en dash </TD> <TD> – </TD> <TD> ... or (pause)</TD> </TR>
-  <TR> <TD align="right"> 7 </TD> <TD> em dash </TD> <TD> — </TD> <TD> ... or (pause)</TD> </TR>
+<TR>  <TH> name </TH> <TH> rich.char </TH> <TH> replace </TH>  </TR>
+  <TR>  <TD> ellipsis </TD> <TD> … </TD> <TD> ... or (pause)</TD> </TR>
+  <TR>  <TD> left curly quote </TD> <TD> “ </TD> <TD>  </TD> </TR>
+  <TR>  <TD> right curly quote </TD> <TD> ” </TD> <TD>  </TD> </TR>
+  <TR>  <TD> left curly apostrophe </TD> <TD> ‘ </TD> <TD> ' </TD> </TR>
+  <TR>  <TD> right curly apostophe </TD> <TD> ’ </TD> <TD> ' </TD> </TR>
+  <TR>  <TD> en dash </TD> <TD> – </TD> <TD> ... or (pause)</TD> </TR>
+  <TR>  <TD> em dash </TD> <TD> — </TD> <TD> ... or (pause)</TD> </TR>
    </TABLE>
 ###Bracket types that `bracketX` and `bracketXtract` can parse:
 <!-- html table generated in R 2.15.1 by xtable 1.7-0 package -->
 <!-- Wed Aug 01 23:11:00 2012 -->
 <TABLE border=1>
-<TR> <TH>  </TH> <TH> bracket types </TH> <TH> names </TH>  </TR>
-  <TR> <TD align="right"> 1 </TD> <TD> &lt;text&gt;   </TD> <TD> angle </TD> </TR>
-  <TR> <TD align="right"> 2 </TD> <TD> (text) </TD> <TD> round </TD> </TR>
-  <TR> <TD align="right"> 3 </TD> <TD> {text} </TD> <TD> curly </TD> </TR>
-  <TR> <TD align="right"> 4 </TD> <TD> [text] </TD> <TD> square </TD> </TR>
+<TR>  <TH> bracket types </TH> <TH> names </TH>  </TR>
+  <TR> <TD> &lt;text&gt;   </TD> <TD> angle </TD> </TR>
+  <TR>  <TD> (text) </TD> <TD> round </TD> </TR>
+  <TR> <TD> {text} </TD> <TD> curly </TD> </TR>
+  <TR>  <TD> [text] </TD> <TD> square </TD> </TR>
    </TABLE>
 
 ### R code used in the clean and import video
