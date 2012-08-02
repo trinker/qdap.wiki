@@ -19,10 +19,10 @@ dat1$dialogue <- bracketX(scrubber(dat1$dialogue))                              
 dat1[nchar(dat1$dialogue) < 3, ]                                                  #check to make sure everything looks good 
 
 dat1$person <- drop.levels(dat1$person)                                           #drop unused people names (factor levels)
-x <- c("Mrs.", "Ms.", "Mr.", "www.", ".com")                                      #remove abreviated names
+x <- c("Mrs.", "Ms.", "Mr.", "www.", ".com")                                      #remove abbreviated names
 dat1$dialogue <- mgsub(c(x, tolower(x)), c("Misses", "Miss", "Mister",  
      "www dot ", " dot com"), dat1$dialogue, fixed=TRUE)
-dat1s <- sentSplit(dat1, "dialogue")                                              #splot TOT into sentences and stem                                                 
+dat1s <- sentSplit(dat1, "dialogue")                                              #split TOT into sentences and stem                                                 
 
 #SANITY CHECKS
 truncdf(dat1s[nchar(as.character(dat1s$dialogue)) < 3, ] )
