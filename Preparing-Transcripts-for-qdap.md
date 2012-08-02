@@ -21,7 +21,7 @@
 <!-- Wed Aug 01 23:11:00 2012 -->
 <TABLE border=1>
 <TR> <TH>  </TH> <TH> bracket types </TH> <TH> names </TH>  </TR>
-  <TR> <TD align="right"> 1 </TD> <TD> &lt text&gt   </TD> <TD> angle </TD> </TR>
+  <TR> <TD align="right"> 1 </TD> <TD> &lt; text ;&gt   </TD> <TD> angle </TD> </TR>
   <TR> <TD align="right"> 2 </TD> <TD> (text) </TD> <TD> round </TD> </TR>
   <TR> <TD align="right"> 3 </TD> <TD> {text} </TD> <TD> curly </TD> </TR>
   <TR> <TD align="right"> 4 </TD> <TD> [text] </TD> <TD> square </TD> </TR>
