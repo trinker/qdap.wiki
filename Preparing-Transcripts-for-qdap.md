@@ -1,6 +1,7 @@
 ##Import Microsoft Word Transcript Into R
 
 ###The following video demonstrates how to clean a Microsoft Word based transcript and read it into R.
+------------------------INSERT VIDEO UPON APPROVAL---------------
 
 ### Some rich text characters to be aware of include:
 <!-- html table generated in R 2.15.1 by xtable 1.7-0 package -->
@@ -35,6 +36,7 @@ left.just(htruncdf(dat1, 15, 80), 2)
 ##Cleaning Transcript Data Imported Into R for qdap
 
 ###The following video demonstrates how to clean a transcript data set for qdap.
+------------------------INSERT VIDEO UPON APPROVAL---------------
 
 ### R code used in the cleaning for qdap video
 ```r
