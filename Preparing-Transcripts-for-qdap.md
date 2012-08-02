@@ -7,7 +7,7 @@
 <!-- html table generated in R 2.15.1 by xtable 1.7-0 package -->
 <!-- Wed Aug 01 22:18:52 2012 -->
 <TABLE border=1>
-<TR>  <TH> name </TH> <TH> rich.char </TH> <TH> replace </TH>  </TR>
+<TR>  <TH> name </TH> <TH> rich char </TH> <TH> replace </TH>  </TR>
   <TR>  <TD> ellipsis </TD> <TD> … </TD> <TD> ... or (pause)</TD> </TR>
   <TR>  <TD> left curly quote </TD> <TD> “ </TD> <TD>  </TD> </TR>
   <TR>  <TD> right curly quote </TD> <TD> ” </TD> <TD>  </TD> </TR>
