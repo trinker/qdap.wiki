@@ -1,3 +1,5 @@
+If your transcripts are in a Microsoft Word format this tutorial will demonstrate one procedure for cleaning and importing your data into R for use with `qdap`.
+
 ###The following video demonstrates how to clean a Microsoft Word based transcript and read it into R.
 ------------------------INSERT VIDEO UPON APPROVAL---------------
 
