@@ -1,7 +1,13 @@
-##Help Pages
+# Help Pages
 
 Welcome to the qdap help pages.  Here are a list of help pages.
 
-###Preparing Transcripts for qdap
+### qdap Philosophy and Mission
+-----Under Construction-----
+
+### Transcript Writing
+-----Under Construction----- (A 21 century approach)
+
+### Preparing Transcripts for qdap
 [Import Microsoft Word Transcript Into R](https://github.com/trinker/qdap/wiki/Import-Microsoft-Word-Transcript-Into-R)  
 [Cleaning Transcript Data Imported Into R for qdap](https://github.com/trinker/qdap/wiki/Cleaning-Transcript-Data-Imported-into-R-for-qdap)
