@@ -22,7 +22,7 @@
 library(qdap);library(gdata)  
 
 #doc is dependant on the name of the researcher's document
-doc <- "TCH 7 Pre-data Les 2,  Year 1, 1-15-09.csv"                                   #this changes each time
+doc <- "TCH 7 Pre-data Les 2,  Year 1, 1-15-09.csv"     
 
 dat1 <- read.csv(doc, header=FALSE,  strip.white = TRUE, sep=",", 
     as.is=FALSE, na.strings= " ") 
