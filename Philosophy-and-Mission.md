@@ -4,4 +4,4 @@ R already has thousands of excellent packages for statistics and visualization. 
 
 The qdap package is born as a means of providing researchers with the tools to analyze data and more importantly as a dynamic system governed by the data, shaped by theory and continuously refined by the field.
 
-![qdaplogo](https://dl.dropbox.com/u/61803503/qdaplogo.png)
+![qdaplogo](https://dl.dropbox.com/u/61803503/qdap_logo.png)
