@@ -1,4 +1,5 @@
-![qdapicon](https://dl.dropbox.com/u/61803503/qdapicon.png) ## qdap Help Pages  
+## qdap Help Pages    
+![qdapicon](https://dl.dropbox.com/u/61803503/qdapicon.png)   
 Welcome to the `qdap` help pages.  Here are a list of help pages.
 
 ### `qdap` Philosophy and Mission
