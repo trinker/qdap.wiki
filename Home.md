@@ -3,7 +3,7 @@
 Welcome to the `qdap` help pages.  Here are a list of help pages.
 
 ### `qdap` Philosophy and Mission
------Under Construction-----
+[Philosphy and Mission](https://github.com/trinker/qdap/wiki/Philosophy-and-Mission)
 
 ### Transcript Writing
 -----Under Construction----- (A 21 century approach)
