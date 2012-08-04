@@ -3,9 +3,9 @@ If your transcripts are in a Microsoft Word format this tutorial will demonstrat
 ###The following video demonstrates how to clean a Microsoft Word based transcript and read it into R.
 ------------------------INSERT VIDEO UPON APPROVAL---------------
 <object width="425" height="350">
-  <param name="movie" value="http://www.youtube.com/watch?v=vTPdtMNeB0I" />
+  <param name="movie" value="http://www.youtube.com/user/wwwLoveWatercom?v=BTRN1YETpyg" />
   <param name="wmode" value="transparent" />
-  <embed src="http://www.youtube.com/watch?v=vTPdtMNeB0I"
+  <embed src="http://www.youtube.com/user/wwwLoveWatercom?v=BTRN1YETpyg"
          type="application/x-shockwave-flash"
          wmode="transparent" width="425" height="350" />
 </object>
