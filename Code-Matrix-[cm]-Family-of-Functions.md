@@ -18,7 +18,7 @@ To download the .pdf of the truncated Romeo and Juliet transcript used in this a
 ```r
 library(qdap)                                                       #load qdap
 browseURL("https://dl.dropbox.com/u/61803503/SampsonGregory.pdf")   #the coded transcript
-dat <- head(rajSPLIT)[, -8]                                         #create a fake data set
+dat <- head(rajSPLIT, 5)[, -8]                                         #create a fake data set
 
 codes <- qcv(nm, sr, cr, spr, fc)                                   #our decided upon codes
 (dat1 <- cm_blank(dat, "dialogue", codes = codes))                  #create a blank code matrix
