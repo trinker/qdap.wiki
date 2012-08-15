@@ -64,6 +64,8 @@ dat.fill <- cm_combine(dat.fill,
         refs = 10:12
     )
 )
+
+#====
 #Using cm2long to make a Gantt plot 
 #First use gantt.plot with all codes and grouping variables
 dat.gantt <- with(dat.fill, gantt.plot(text, 
