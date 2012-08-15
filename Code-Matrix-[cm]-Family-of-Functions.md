@@ -16,7 +16,6 @@ To download the .pdf of the truncated Romeo and Juliet transcript used in this a
 
 ### R code used in the code matrix (`cm`) family functions tutorial
 ```r
-
 library(qdap)                                                       #load qdap
 browseURL("https://dl.dropbox.com/u/61803503/SampsonGregory.pdf")   #the coded transcript
 dat <- head(rajSPLIT)[, -8]                                         #create a fake data set
@@ -52,6 +51,10 @@ coded <- list(
 dat.fill <- cm_fill(dat1, coded) #now feed the range codes to cm_fill
 
 #===========================================================
+
+#Using cm_combine to combine codes into a parent node
+dat.fill <- cm_combine(dat.fill, combined.columns = list(other = c("nm", "fc"),  refs = 10:12))
+
 #Using cm2long to make a Gantt plot 
 dat.gantt <- with(dat.fill, gantt.plot(text, 
     list(person, tot, act, sex, fam.aff, died, word.num, nm, 
@@ -59,6 +62,9 @@ dat.gantt <- with(dat.fill, gantt.plot(text,
 
 NEW <- cm2long(data.frame(dat.fill, dat.gantt[, c("start", "end")]), 
     code.vars = qcv(terms="nm sr cr spr fc"), no.code="nc")
+
+NEW2 <- cm2long(data.frame(dat.fill, dat.gantt[, c("start", "end")]), 
+    code.vars = qcv(terms="other refs"), no.code="nc")
 
 library(ggplot2)
 theplot <- ggplot(NEW, aes(colour=person)) +                                             
@@ -90,6 +96,20 @@ theplot2 <- ggplot(NEW, aes(colour=person)) +
     opts(legend.position = "none")  
 
 gghorX(theplot2)
+
+theplot3 <- ggplot(NEW2, aes(colour=person)) +                                             
+    geom_vline(xintercept = seq(0, round(max(NEW2$end) -2), 5), colour="gray92",           
+       size = .025) +                                                                     
+    geom_vline(xintercept = seq(0, round(max(NEW2$end) -2), 25), colour="gray50",          
+       size = .05) +                                                                       
+    geom_segment(aes(x=start, xend=end, y=code, yend=code), size=2) +              
+    xlab("duration (words)") + opts(legend.position = "none") +                       
+    theme_bw() +                                                                           
+    scale_x_continuous(expand = c(0,0))+                                                   
+    opts(title = "Combined Codes") +                                         
+    opts(panel.background = theme_rect(fill=NA, col="black"))  
+
+gghorX(theplot3)
 ```
 
 ###Gantt plots produced from the script above
