@@ -1,6 +1,6 @@
 Often we want to code transcripts according to some coding scheme and then use this information to generate descriptive statistics, create visualizations and produce statistical analysis.  The `cm` family of `qdap` functions can assist in converting coded transcripts into a code matrix.
 
-The following tutorial will walk the user through the use of `cm_blank`, `cm_transform`, `cm_temp`, `cm_fill`, `cm2long` and `cm_combine`.  
+The following tutorial will walk the user through the use of `cm_blank`, `cm_transform`, `cm_range.temp`, `cm_fill`, `cm2long` and `cm_combine`.  
 
 ###The basic process for creating a code matrix (`cm`)
 
