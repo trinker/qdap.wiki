@@ -56,6 +56,14 @@ dat.fill <- cm_fill(dat1, coded) #now feed the range codes to cm_fill
 #Using cm_combine to combine codes into a parent node
 dat.fill <- cm_combine(dat.fill, combined.columns = list(other = c("nm", "fc"),  refs = 10:12))
 
+#        OR
+
+dat.fill <- cm_combine(dat.fill, 
+    combined.columns = list(
+        other = c("nm", "fc"),  
+        refs = 10:12
+    )
+)
 #Using cm2long to make a Gantt plot 
 dat.gantt <- with(dat.fill, gantt.plot(text, 
     list(person, tot, act, sex, fam.aff, died, word.num, nm, 
