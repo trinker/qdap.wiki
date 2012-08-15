@@ -1,3 +1,5 @@
+Often we want to code transcripts according to some coding scheme and then use this information to generate descriptive statistics, create visualizations and produce statistical analysis.  The `cm` family of `qdap` functions can assist in converting coded transcripts into a code matrix.
+
 ```r
 
 library(qdap)                                                       #load qdap
