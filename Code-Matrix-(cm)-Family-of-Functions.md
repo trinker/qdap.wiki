@@ -3,9 +3,11 @@ Often we want to code transcripts according to some coding scheme and then use t
 The following tutorial will walk the user through the use of `cm_blank`, `cm_transform`, `cm_fill` and `cm2long`.  The basic process for creating a code matrix is:
 
 1. use `cm_blank` with a list of codes to generate a blank code matrix
-2. * d
-   *d
-3. d
+2. either fill in a .csv coded file and read in or use `cm_fill` to feed a `list` of range codes
+3. use the code matrix for analysis; for analysis requiring long format use `cm2long`
+
+
+---insert video----
 
 ```r
 
@@ -83,3 +85,7 @@ theplot2 <- ggplot(NEW, aes(colour=person)) +
 
 gghorX(theplot2)
 ```
+
+Gantt plots produced from the script above:
+![Gantt Plot 1](https://dl.dropbox.com/u/61803503/cm.png )
+![Gantt Plot 2](https://dl.dropbox.com/u/61803503/cm2.png )
