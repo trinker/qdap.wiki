@@ -8,7 +8,7 @@ The following tutorial will walk the user through the use of `cm_blank`, `cm_tra
 2. either fill in a .csv coded file and read in or use `cm_fill` to feed a `list` of range codes
 3. use the code matrix for analysis; for analysis requiring long format use `cm2long`
 
-To download the .pdf of the fake transcript used in this analysis [click here](https://dl.dropbox.com/u/61803503/SampsonGregory.pdf).
+To download the .pdf of the truncated Romeo and Juliet transcript used in this analysis [click here](https://dl.dropbox.com/u/61803503/SampsonGregory.pdf).
 
 ###The following video demonstrates how to use the code matrix (`cm`) family of funtions.
 ------------------------INSERT VIDEO UPON COMPLETION---------------
