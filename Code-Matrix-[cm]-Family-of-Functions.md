@@ -1,6 +1,6 @@
 Often we want to code transcripts according to some coding scheme and then use this information to generate descriptive statistics, create visualizations and produce statistical analysis.  The `cm` family of `qdap` functions can assist in converting coded transcripts into a code matrix.
 
-The following tutorial will walk the user through the use of `cm_blank`, `cm_transform`, `cm_fill` and `cm2long`.  
+The following tutorial will walk the user through the use of `cm_blank`, `cm_transform`, `cm_temp`, `cm_fill`, `cm2long` and `cm_combine`.  
 
 ###The basic process for creating a code matrix (`cm`)
 
@@ -38,6 +38,7 @@ dat2 <- read.csv(file = "http://dl.dropbox.com/u/61803503/test1.csv", strip.whit
 #read in the coded transformed csv
 dat3 <- read.csv("http://dl.dropbox.com/u/61803503/test2.csv", strip.white = TRUE, as.is=FALSE)
 cm_transform(dat3, "dialogue")  #transform the transformed dataframe
+cm_range.temp(codes)
 
 #method 2: use the word.num column/row to range code 
 coded <- list(
