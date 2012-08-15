@@ -13,6 +13,7 @@ To download the .pdf of the fake transcript used in this analysis [click here](h
 ###The following video demonstrates how to use the code matrix (`cm`) family of funtions.
 ------------------------INSERT VIDEO UPON COMPLETION---------------
 
+### R code used in the code matrix (`cm`) family functions tutorial
 ```r
 
 library(qdap)                                                       #load qdap
@@ -90,6 +91,6 @@ theplot2 <- ggplot(NEW, aes(colour=person)) +
 gghorX(theplot2)
 ```
 
-Gantt plots produced from the script above:
+#Gantt plots produced from the script above
 ![Gantt Plot 1](https://dl.dropbox.com/u/61803503/cm.png )
 ![Gantt Plot 2](https://dl.dropbox.com/u/61803503/cm2.png )
