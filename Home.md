@@ -13,7 +13,7 @@ Welcome to the `qdap` help pages.  Here are a list of help pages.
 [Cleaning Transcript Data Imported Into R for qdap](https://github.com/trinker/qdap/wiki/Cleaning-Transcript-Data-Imported-into-R-for-qdap)
 
 ### Using Code Matrix (`cm`) Family of Functions
-[Using Code Matrix Functions](https://github.com/trinker/qdap/wiki/Code-Matrix-(cm)-Family-of-Functions)
+[Using Code Matrix Functions](https://github.com/trinker/qdap/wiki/Code-Matrix-[cm]-Family-of-Functions)
 
 ### Using `qdap`: Functions List
 -----Under Construction-----
