@@ -10,7 +10,7 @@ The following tutorial will walk the user through the use of `cm_blank`, `cm_tra
 
 
 ###The following video demonstrates how to use the code matrix (`cm`) family of funtions.
-------------------------INSERT VIDEO UPON COMPLETION---------------
+[http://www.youtube.com/watch?v=9GxnEhsRINk&feature=youtu.be](http://www.youtube.com/watch?v=9GxnEhsRINk&feature=youtu.be)
 
 To download the .pdf of the truncated Romeo and Juliet transcript used in this analysis [click here](https://dl.dropbox.com/u/61803503/SampsonGregory.pdf).
 
