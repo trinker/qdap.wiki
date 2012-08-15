@@ -80,6 +80,7 @@ theplot <- ggplot(NEW, aes(colour=person)) +
     opts(panel.background = theme_rect(fill=NA, col="black"))  
 
 gghorX(theplot)
+#====
 
 theplot2 <- ggplot(NEW, aes(colour=person)) +                                             
     geom_vline(xintercept = seq(0, round(max(NEW$end) -2), 5), colour="gray92",           
@@ -96,6 +97,7 @@ theplot2 <- ggplot(NEW, aes(colour=person)) +
     opts(legend.position = "none")  
 
 gghorX(theplot2)
+#====
 
 theplot3 <- ggplot(NEW2, aes(colour=person)) +                                             
     geom_vline(xintercept = seq(0, round(max(NEW2$end) -2), 5), colour="gray92",           
