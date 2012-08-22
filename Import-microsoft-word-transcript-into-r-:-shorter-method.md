@@ -1,7 +1,8 @@
 If your transcripts are in a Microsoft Word format this tutorial will demonstrate one procedure for cleaning and importing your data into R for use with `qdap`.  This method is shorter and automates most of the parsing for the researcher.  If this method (relies on `read.transcript`) fails the researcher will have to use the [alternative method](https://github.com/trinker/qdap/wiki/Import-Microsoft-Word-Transcript-Into-R-:-Longer-Safer-Method) and do the parsing by hand.
 
 ###The following video demonstrates how to clean a Microsoft Word based transcript and read it into R.
-------------------------INSERT VIDEO UPON APPROVAL---------------
+[Video](http://www.youtube.com/watch?v=ahn_Qm2MQjI)
+[MS Word Transcript and R Script (zip file)](https://dl.dropbox.com/u/61803503/MS_Word_trans_2_R.zip)
 
 
 ### R code used in the clean and import video
