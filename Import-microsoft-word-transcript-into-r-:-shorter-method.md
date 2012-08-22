@@ -17,8 +17,7 @@ htruncdf(dat,,50)
 dat <- rm_row(dataframe = dat,  search.column = "person", terms = c("[Cro", "[St"))
 dat                                            #look at it
 #use column number instead
-dat <- rm_row(dat, 1, c("[Cro", "[St"))  
-dat                                            #look at it                    
+rm_row(dat, 1, c("[Cro", "[St"))               
 
 #The dash argument: see also ellipsis & quote2bracket arguments
 args(read.transcript)   #function arguments
