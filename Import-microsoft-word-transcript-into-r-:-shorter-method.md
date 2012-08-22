@@ -14,7 +14,7 @@ dat <- read.transcript(file = "Test.xlsx", header = FALSE,
 htruncdf(dat,,50)
 
 #use rm_row to remove between row annotations
-dat <- rm_row(dat, "person", c("[Cro", "[St"))
+dat <- rm_row(dataframe = dat,  search.column = "person", terms = c("[Cro", "[St"))
 dat                                            #look at it
 #use column number instead
 dat <- rm_row(dat, 1, c("[Cro", "[St"))  
