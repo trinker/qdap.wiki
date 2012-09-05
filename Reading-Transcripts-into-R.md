@@ -1,14 +1,23 @@
 ----under construction---------
 
 ```r
-require(RCurl);library(qdap)
-bin <- getBinaryURL("https://dl.dropbox.com/u/61803503/trancript1.docx",
-           ssl.verifypeer=FALSE)  
-con <- file("trans1.docx", open = "wb")
-writeBin(bin, con)
-close(con)
-dat <- read.transcript("trans1.docx") 
-dat      
+library(qdap)
+url_dl("transcript1.docx")
+dat1 <- read.transcript("transcript1.docx") 
+dat1 <- read.transcript("transcript1.docx", quote2bracket = c("f", "y")) 
+dat1      
 
-delete("trans2.docx")   
+url_dl("transcript2.docx")
+dat2 <- read.transcript("transcript2.docx")         #error
+dat2 <- read.transcript("transcript2.docx", sep="-") 
+dat2      
+
+url_dl("transcript3.docx")
+dat3 <- read.transcript("transcript3.docx")         #error
+dat3 <- read.transcript("transcript3.docx", skip=1) 
+dat3      
+
+
+#tidy up and delete everything
+lapply(c("transcript1.docx", "transcript2.docx","transcript3.docx"), delete)   
 ```
