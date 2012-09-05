@@ -11,7 +11,7 @@ Welcome to the `qdap` help pages.  Here are a list of help pages.
 ### Preparing Transcripts for `qdap`
 [Import Microsoft Word Transcript Into R: Longer, Safer Method](https://github.com/trinker/qdap/wiki/Import-Microsoft-Word-Transcript-Into-R-:-Longer-Safer-Method)  
 [Import Microsoft Word Transcript Into R: Shorter `read.transcript` method](https://github.com/trinker/qdap/wiki/Import-Microsoft-Word-Transcript-Into-R-:-shorter-Method)  
-[Cleaning Transcript Data Imported Into R for qdap](https://github.com/trinker/qdap/wiki/Cleaning-Transcript-Data-Imported-into-R-for-qdap)
+[Cleaning Transcript Data Imported Into R for qdap](https://github.com/trinker/qdap/wiki/Cleaning-Transcript-Data-Imported-into-R-for-qdap)    
 [Reading Transcripts Into R{under constr}](https://github.com/trinker/qdap/wiki/Reading-Transcripts-into-R)
 
 ### Using Code Matrix (`cm`) Family of Functions
