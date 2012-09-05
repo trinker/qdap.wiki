@@ -9,7 +9,7 @@ Welcome to the `qdap` help pages.  Here are a list of help pages.
 -----Under Construction----- (A 21 century approach)
 
 ### Preparing Transcripts for `qdap`
-[1) Reading .docx (MS Word) Transcripts Into R](https://github.com/trinker/qdap/wiki/Reading-.docx-(MS-Word)-Transcripts-into-R)   
+[1) Reading .docx (MS Word) Transcripts Into R](https://github.com/trinker/qdap/wiki/Reading-.docx-%5BMS-Word%5D-Transcripts-into-R)   
 [Import Microsoft Word Transcript Into R: Longer, Safer Method](https://github.com/trinker/qdap/wiki/Import-Microsoft-Word-Transcript-Into-R-:-Longer-Safer-Method)  
 [Import Microsoft Word Transcript Into R: Shorter `read.transcript` method](https://github.com/trinker/qdap/wiki/Import-Microsoft-Word-Transcript-Into-R-:-shorter-Method)  
 [Cleaning Transcript Data Imported Into R for qdap](https://github.com/trinker/qdap/wiki/Cleaning-Transcript-Data-Imported-into-R-for-qdap)    
