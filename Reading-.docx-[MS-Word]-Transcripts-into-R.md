@@ -1,6 +1,6 @@
 Typically a researcher will have a data set in a .docx format (MS Word and Open Office use this format).  A transcript may look something like this [(LINK)](https://dl.dropbox.com/u/61803503/transcript1.docx).  `read.transcript` enables the user to import .docx, .csv and .xlsx files into R for use with the `qdap` package.
 
-There are a caveats to be aware of when reading .docx files into R.  The function expects .docx files to be in a two column format separated with some character (default is colon).  While document headers do not affect the read in the any text before the dialogue may need to be skipped using the `skip` argument.  Generally a break in a turn of talk is handled by the `merge.broke.tot` argument and will merge the two, however, some of these breaks may need to be removed from the .docx manual after inspect the data frame that is read in.
+There are a caveats to be aware of when reading .docx files into R.  The function expects .docx files to be in a two column format separated with some character (default is colon).  While document headers do not affect the read in the any text before the dialogue may need to be skipped using the `skip` argument.  Generally a break in a turn of talk is handled by the `merge.broke.tot` argument and will merge the two, however, some of these breaks may need to be removed from the .docx manually after inspect the data frame that is read in.
 
 Below is a script that allows the user to read in three slightly different .docx transcripts and test `read.transcript` and some of its arguments.
 
