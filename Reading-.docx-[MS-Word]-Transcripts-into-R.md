@@ -4,7 +4,6 @@ There are a caveats to be aware of when reading .docx files into R.  The functio
 
 Below is a video and script that demonstrates how the user can read in .docx transcripts with `read.transcript`.
 
-Test
 ###Tutorial Video Deomonstrating the Use of `read.transcript`
 [Video](http://www.youtube.com/watch?v=3Ez6kgZWJsM&feature=youtu.be)
 
