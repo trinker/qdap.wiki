@@ -2,12 +2,12 @@
 
 ```r
 require(RCurl);library(qdap)
-bin <- getBinaryURL("https://dl.dropbox.com/u/61803503/Test2.docx",
+bin <- getBinaryURL("https://dl.dropbox.com/u/61803503/trancript1.docx",
            ssl.verifypeer=FALSE)  
-con <- file("TEST5.docx", open = "wb")
+con <- file("trans1.docx", open = "wb")
 writeBin(bin, con)
 close(con)
-dat <- read.transcript("TEST5.docx") 
+dat <- read.transcript("trans1.docx") 
 dat      
 
 delete("TEST5.docx")   
