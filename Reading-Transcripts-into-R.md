@@ -10,5 +10,5 @@ close(con)
 dat <- read.transcript("trans1.docx") 
 dat      
 
-delete("TEST5.docx")   
+delete("trans2.docx")   
 ```
