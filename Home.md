@@ -20,3 +20,6 @@ Welcome to the `qdap` help pages.  Here are a list of help pages.
 
 ### Using `qdap`: Functions List
 -----Under Construction-----
+
+###Extending `qdap`
+[Abstract Parsing in Meta Analysis ](https://github.com/trinker/qdap/wiki/Abstract-Parsing-in-Meta-Analysis)
