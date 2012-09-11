@@ -68,23 +68,25 @@ This is a continuation from the Importing References Into R and Cleaning script.
 ```r
 library(qdap)
 url_dl("ref_test_clean.csv") 
-options(width=10000)) 
+v <- list(read.csv("ref_test.csv", header=FALSE, 
+    row.names=NULL, stringsAsFactors = FALSE), NA)
+options(width=10000)
 
 #generate word lists (dictionaries) to exclude/include terms
 matches <- list(
     gender = c(" male", " female", " women", " man ", " men ", " boy", " girl"),
     brain = c(" brain", " cogni", " process", " mental"),
-    reading = c(" read", " comprehen", " strat", " skill"),
+    reading = c(" read ", " reads ", " comprehen", " strat", " skill"),
     teach = c(" teach", " taught", " instruct", " pedagogy")
 )
 
-a <- with(v[[1]], termco.a(abs, id, match.list  = matches, 
+a <- with(v[[1]], termco.a(abstract, id, match.list  = matches, 
     short.term=TRUE, ignore.case = TRUE))
 a
 names(a)
 head(a$raw, 20)
 
-b <- with(v[[1]], termco.a(abs, id, match.list  = unlist(matches), 
+b <- with(v[[1]], termco.a(abstract, id, match.list  = unlist(matches), 
     short.term=TRUE, ignore.case = TRUE))
 b
 head(b$raw, 20)
