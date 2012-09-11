@@ -19,7 +19,7 @@ The following programs are open source tools used in this tutorial: [Zotero](htt
 ###Preparing References for Importing Into R
 [Exporting Endnote Library (.enl) to Zotero (.ris)](http://www.youtube.com/watch?v=yBEa5-RbYEA&feature=youtu.be)    
 [Exporting Zotero Library (.ris) to Jabref Library (.bib)]()    
-[Exporting Jabref Library (.bib) to .csv]()    
+[Exporting Jabref Library (.bib) to .csv](http://www.youtube.com/watch?v=Qg6zZ3oPSQ8)    
 
 ###Importing References Into R and Cleaning
 Before importing into R it is recommended the researcher examine the data manually and eliminate duplicates from the list.
