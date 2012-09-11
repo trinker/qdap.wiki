@@ -24,8 +24,6 @@ The following programs are open source tools used in this tutorial: [Zotero](htt
 ###Importing References Into R and Cleaning
 Before importing into R it is recommended the researcher examine the data manually and eliminate duplicates from the list.
 
-[Video to Accompany the Script Below]()
-
 ```r
 library(qdap)
 url_dl("ref_test.csv") 
@@ -66,7 +64,9 @@ v <- split(z, scrubber(z$abstract )%in% c("", " "))     #separate files with bla
 # delete("ref_test.csv")            #delete the sample csv file
 ```
 ###Using `qdap` to Analyze Abstracts
-This is a continuation from the Importing References Into R and Cleaning script.
+This is a continuation from the Importing References Into R and Cleaning script.    
+
+[Video to Accompany the Script Below]()
 ```r
 library(qdap)
 url_dl("ref_test_clean.csv") 
