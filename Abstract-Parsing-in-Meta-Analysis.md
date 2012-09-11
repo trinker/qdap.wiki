@@ -11,7 +11,7 @@ The following programs are open source tools used in this tutorial: [Zotero](htt
 4. Make sure you gathered from non traditional data bases as well (eg [google Scholar](http://scholar.google.com/)) as these may be sources of unpublished work and dissertations.  Because often non significant results are never published and wind up on google scholar, using these works in your analysis can help reduce publication bias.
 
 ###Gathering  Reference Search Results from Various Data Bases
-[Exporting From Database to Zotero (.ris)]()    
+[Exporting From Database to Zotero (.ris)](http://www.youtube.com/watch?v=hRjFEJ6Z3EI&feature=youtu.be)    
 [Exporting From google Scholar to Zotero (.ris)]()    
 [Exporting From Database to Jabref (.bib)]()    
 
