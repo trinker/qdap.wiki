@@ -5,7 +5,7 @@ The steps to importing a references library into R and parsing with `termco.a` d
 The following programs are open source tools used in this tutorial: [Zotero](http://www.zotero.org/), [Jabref](http://jabref.sourceforge.net/)
 
 1. If you use Endnote export your Endnote (.enl) library to Zotero (.ris) [got to step 2]
-2. If you use Zotero export you Zotero (.ris) library to bibtex (.bib) format [go to step 3]
+2. If you use Zotero export your Zotero (.ris) library to bibtex (.bib) format [go to step 3]
 3. If you use bibtex (.bib; I use Jabref) export to csv and then import into R
 
 4. Make sure you gathered from non traditional data bases as well (eg [google Scholar](http://scholar.google.com/)) as these may be sources of unpublished work and dissertations.  Because often non significant results are never published and wind up on google scholar, using these works in your analysis can help reduce publication bias.
