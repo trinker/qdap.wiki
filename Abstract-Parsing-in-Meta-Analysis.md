@@ -29,7 +29,7 @@ library(qdap)
 url_dl("ref_test.csv") 
 options(width=10000)
 
-#header = FALSE allows all columns to red in
+#header = FALSE allows all columns to read in
 x <- read.csv("ref_test.csv", header=FALSE, row.names=NULL, stringsAsFactors = FALSE)
 htruncdf(x, 20)
 truncdf(x)
