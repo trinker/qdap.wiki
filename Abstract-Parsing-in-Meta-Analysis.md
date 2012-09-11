@@ -68,7 +68,7 @@ This is a continuation from the Importing References Into R and Cleaning script.
 ```r
 library(qdap)
 url_dl("ref_test_clean.csv") 
-v <- list(read.csv("ref_test.csv", header=FALSE, 
+v <- list(read.csv("ref_test_clean.csv", header=FALSE, 
     row.names=NULL, stringsAsFactors = FALSE), NA)
 options(width=10000)
 
