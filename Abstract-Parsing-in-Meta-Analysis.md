@@ -12,7 +12,7 @@ The following programs are open source tools used in this tutorial: [Zotero](htt
 
 ###Gathering  Reference Search Results from Various Data Bases
 [Exporting From Database to Zotero (.ris)](http://www.youtube.com/watch?v=hRjFEJ6Z3EI&feature=youtu.be)    
-[Exporting From google Scholar to Zotero (.ris)]()    
+[Exporting From google Scholar to Zotero (.ris)](http://www.youtube.com/watch?v=wb5UeosAvwQ&feature=youtu.be)    
 [Exporting From Database to Jabref (.bib)]()    
 
 
