@@ -1,6 +1,6 @@
 The process of parsing through abstracts for exclusion/inclusion can be made more automated with thoughtful researcher choices for abstract parsing vocabulary and the `qdap` package's `termco.a` function.
 
-The steps to importing a references library into R and parsing with `termco.a` depend on researcher choices and the citation program the researcher uses (Endnote, Zotero and Jabref [bibtex] are some of the key programs researchers use).  The following series of videos and scripts are meant as a _**choose your own destiny**_ style tutorial rather than a linear sequence of steps to pass through.  The following list is a general pathway a researcher may take (the eventual goal is to get your reference file into either a csv or bibtex format):
+The steps to importing a references library into R and parsing with `termco.a` depend on researcher choices and the citation program the researcher uses (Endnote, Zotero and Jabref [bibtex] are some of the key programs researchers use).  The following series of videos and scripts are meant as a _**choose your own destiny**_ style tutorial rather than a linear sequence of steps to pass through.  The following list is a general pathway a researcher may take (the eventual goal is to get your reference file into a .csv format):
 
 The following programs are open source tools used in this tutorial: [Zotero](http://www.zotero.org/), [Jabref](http://jabref.sourceforge.net/)
 
