@@ -64,3 +64,44 @@ v <- split(z, scrubber(z$abstract )%in% c("", " "))     #separate files with bla
 # delete("ref_test.csv")            #delete the sample csv file
 ```
 ###Using `qdap` to Analyze Abstracts
+This is a continuation from the Importing References Into R and Cleaning script.
+```r
+library(qdap)
+url_dl("ref_test_clean.csv") 
+options(width=10000)) 
+
+#generate word lists (dictionaries) to exclude/include terms
+matches <- list(
+    gender = c(" male", " female", " women", " man ", " men ", " boy", " girl"),
+    brain = c(" brain", " cogni", " process", " mental"),
+    reading = c(" read", " comprehen", " strat", " skill"),
+    teach = c(" teach", " taught", " instruct", " pedagogy")
+)
+
+a <- with(v[[1]], termco.a(abs, id, match.list  = matches, 
+    short.term=TRUE, ignore.case = TRUE))
+a
+names(a)
+head(a$raw, 20)
+
+b <- with(v[[1]], termco.a(abs, id, match.list  = unlist(matches), 
+    short.term=TRUE, ignore.case = TRUE))
+b
+head(b$raw, 20)
+termco2mat(b$raw)
+v[[2]]  # <- find abstracts for these ones (they were missing)            
+
+htruncdf(a)
+All <- rowSums(a$raw[, 3:6]) > 0
+brain <- a$raw[, 4] > 0
+reading <- a$raw[, 5] > 0
+
+p <- z[brain, ]
+truncdf(p)
+write.table(p, file = "foo.csv",  sep = ",", col.names = T, 
+    row.names=F, qmethod = "double") 
+
+truncdf(z[All, ])
+
+# delete("ref_test_clean.csv")            #delete the sample csv file
+```
