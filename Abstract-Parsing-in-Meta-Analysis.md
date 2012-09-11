@@ -55,7 +55,11 @@ z <- data.frame(id=1:nrow(x), x[, 1:which(colnames(x) == "Year")],
 
 truncdf(z, 10)                      #view it
 z$abstract                          #the abstract
-v <- split(z, scrubber(z$abs)%in% c("", " "))     #separate files with blank abstracts
+
+#remove symbols etc
+parse.symb <- c("{", "}", "(", ")", "/", "-")  #vector of removal terms
+z$abstract <- mgsub(parse.symb, " ", z$abstract)
+v <- split(z, scrubber(z$abstract )%in% c("", " "))     #separate files with blank abstracts
 
 # delete("ref_test.csv")            #delete the sample csv file
 ```
