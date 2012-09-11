@@ -24,4 +24,39 @@ The following programs are open source tools used in this tutorial: [Zotero](htt
 ###Importing References Into R and Cleaning
 Before importing into R it is recommended the researcher examine the data manually and eliminate duplicates from the list.
 
+```r
+library(qdap)
+url_dl("ref_test.csv") 
+options(width=10000)
+
+#header = FALSE allows all columns to red in
+x <- read.csv("ref_test.csv", header=FALSE, row.names=NULL, stringsAsFactors = FALSE)
+htruncdf(x, 20)
+truncdf(x)
+
+colnames(x)[1:26] <- as.character(unlist(x[1, 1:26]))
+x <- x[-1, ]; rownames(x) <- NULL   #remove first row (this was the header)
+
+#remove any empty columns and rows
+FUN <- function(x) !all(is.na(x))   #function to remove blank columns
+x <- x[, sapply(x, FUN)]            #remove blank columns
+#function to rm empty columns
+metaclean <- function(x)gsub('\"', "", gsub("\\.(?=\\.*$)", "", x, perl=TRUE)) 
+x <- rm_empty_row(x)                #remove blank rows
+
+htruncdf(x, 20)  #use this to make decisions about which columns to keep/paste
+#create an index of the columns containing the abstract and key terms pieces
+index <- which(colnames(x) %in% qcv(V27, V31))   
+truncdf(x[, index])
+
+z <- data.frame(id=1:nrow(x), x[, 1:which(colnames(x) == "Year")], 
+    abstract = metaclean(scrubber(paste2(x[, index[1]:index[2]]))), 
+    stringsAsFactors = FALSE) 
+
+truncdf(z, 10)                      #view it
+z$abstract                          #the abstract
+v <- split(z, scrubber(z$abs)%in% c("", " "))     #separate files with blank abstracts
+
+# delete("ref_test.csv")            #delete the sample csv file
+```
 ###Using `qdap` to Analyze Abstracts
