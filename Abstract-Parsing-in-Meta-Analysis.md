@@ -24,6 +24,8 @@ The following programs are open source tools used in this tutorial: [Zotero](htt
 ###Importing References Into R and Cleaning
 Before importing into R it is recommended the researcher examine the data manually and eliminate duplicates from the list.
 
+[Video to Accompany the Script Below]()
+
 ```r
 library(qdap)
 url_dl("ref_test.csv") 
@@ -68,7 +70,7 @@ This is a continuation from the Importing References Into R and Cleaning script.
 ```r
 library(qdap)
 url_dl("ref_test_clean.csv") 
-v <- list(read.csv("ref_test_clean.csv", header=FALSE, 
+v <- list(read.csv("ref_test_clean.csv", 
     row.names=NULL, stringsAsFactors = FALSE), NA)
 options(width=10000)
 
@@ -76,7 +78,7 @@ options(width=10000)
 matches <- list(
     gender = c(" male", " female", " women", " man ", " men ", " boy", " girl"),
     brain = c(" brain", " cogni", " process", " mental"),
-    reading = c(" read ", " reads ", " comprehen", " strat", " skill"),
+    reading = c(" read ", " reads ", " reading ", " comprehen", " strat", " skill"),
     teach = c(" teach", " taught", " instruct", " pedagogy")
 )
 
@@ -93,7 +95,7 @@ head(b$raw, 20)
 termco2mat(b$raw)
 v[[2]]  # <- find abstracts for these ones (they were missing)            
 
-htruncdf(a)
+htruncdf(a$raw)
 All <- rowSums(a$raw[, 3:6]) > 0
 brain <- a$raw[, 4] > 0
 reading <- a$raw[, 5] > 0
