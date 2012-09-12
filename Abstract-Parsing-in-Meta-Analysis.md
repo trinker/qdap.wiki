@@ -109,3 +109,11 @@ truncdf(z[All, ])
 
 # delete("ref_test_clean.csv")            #delete the sample csv file
 ```
+
+###Using `qdap` to Classify an Article as Qualitative or Quantitative
+
+[Video to Accompany the Script Below]()
+
+```r
+code to come
+```
