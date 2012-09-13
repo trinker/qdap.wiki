@@ -101,6 +101,10 @@ All <- rowSums(a$raw[, 3:6]) > 0
 brain <- a$raw[, 4] > 0
 reading <- a$raw[, 5] > 0
 
+#Articles that contain > 0 for each category
+Reduce(`+`, lapply(a$raw[, 3:6], function(x) x > 0))
+#notice that no article contained every category (n = 4)
+
 p <- z[brain, ]
 truncdf(p)
 write.table(p, file = "foo.csv",  sep = ",", col.names = T, 
