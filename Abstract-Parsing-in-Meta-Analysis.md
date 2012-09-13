@@ -65,7 +65,7 @@ v <- split(z, scrubber(z$abstract )%in% c("", " "))     #separate files with bla
 # delete("ref_test.csv")            #delete the sample csv file
 ```
 ###Using `qdap` to Analyze Abstracts
-This is a continuation from the Importing References Into R and Cleaning script.    
+This is a continuation from the _Importing References Into R and Cleaning_ script.    
 
 [Video to Accompany the Script Below](http://www.youtube.com/watch?v=q0X61gHAinY&feature=youtu.be)
 ```r
