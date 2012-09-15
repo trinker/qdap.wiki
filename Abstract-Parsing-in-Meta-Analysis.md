@@ -9,23 +9,22 @@ The following programs are open source tools used in this tutorial: [Zotero](htt
 2. If you use Zotero export your Zotero (.ris) library to bibtex (.bib) format [go to step 3]
 3. If you use bibtex (.bib; I use Jabref) export to csv and then import into R
 
-4. Make sure you gathered from non traditional data bases as well (eg [google Scholar](http://scholar.google.com/)) as these may be sources of unpublished work and dissertations.  Because often non significant results are never published and wind up on google scholar, using these works in your analysis can help reduce publication bias.
+4. Make sure you gathered from non traditional data bases as well (eg [google Scholar](http://scholar.google.com/), [ProQuest Dissertations and Theses](http://www.proquest.com/en-US/catalogs/databases/detail/pqdt.shtml)) as these may be sources of unpublished work and dissertations.  Because often non significant results are never published and wind up on google scholar, using these types ofwork in your analysis can help reduce publication bias.
 
 5. Remove duplicates.  [Mendeley](http://www.mendeley.com/) is particularly good at removing duplicates.  For a series of videos on using Mendeley [click here](http://www.youtube.com/user/DRPDParker?gl=UG&hl=en-GB)
 ###Gathering  Reference Search Results from Various Data Bases
 [Exporting From Database to Zotero (.ris)](http://www.youtube.com/watch?v=hRjFEJ6Z3EI&feature=youtu.be)    
 [Exporting From google Scholar to Zotero (.ris)](http://www.youtube.com/watch?v=wb5UeosAvwQ&feature=youtu.be)    
 [Exporting From Database to Jabref (.bib)](http://www.youtube.com/watch?v=5lStKC0nStk&feature=youtu.be)    
-
+[Exporting From ProQuest to Zotero (.ris)](http://www.youtube.com/watch?v=U3-FjuWYJiY&feature=youtu.be) 
 
 ###Preparing References for Importing Into R
 [Exporting Endnote Library (.enl) to Zotero (.ris)](http://www.youtube.com/watch?v=yBEa5-RbYEA&feature=youtu.be)    
 [Exporting Zotero Library (.ris) to Jabref Library (.bib)](http://www.youtube.com/watch?v=csRy_3M-I74&feature=youtu.be)    
 [Exporting Jabref Library (.bib) to .csv](http://www.youtube.com/watch?v=Qg6zZ3oPSQ8)    
 
-###Importing References Into R and Cleaning
-Before importing into R it is recommended the researcher examine the data manually and eliminate duplicates from the list.
 
+###Importing References Into R and Cleaning
 ```r
 library(qdap)
 url_dl("ref_test.csv") 
