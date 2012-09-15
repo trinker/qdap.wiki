@@ -2,7 +2,7 @@ The process of parsing through abstracts for exclusion/inclusion can be made mor
 
 The steps to importing a references library into R and parsing with `termco.a` depend on researcher choices and the citation program the researcher uses (Endnote, Zotero and Jabref [bibtex] are some of the key programs researchers use).  The following series of videos and scripts are meant as a _**choose your own destiny**_ style tutorial rather than a linear sequence of steps to pass through.  The following list is a general pathway a researcher may take (the eventual goal is to get your reference file into a .csv format):
 
-The following programs are open source tools used in this tutorial: [Zotero](http://www.zotero.org/), [Jabref](http://jabref.sourceforge.net/)
+The following programs are open source tools used in this tutorial: [Zotero](http://www.zotero.org/), [Jabref](http://jabref.sourceforge.net/), [Mendeley](http://www.mendeley.com/)
 
 ###General Outline of the Process
 1. If you use Endnote export your Endnote (.enl) library to Zotero (.ris) [got to step 2]
@@ -11,6 +11,7 @@ The following programs are open source tools used in this tutorial: [Zotero](htt
 
 4. Make sure you gathered from non traditional data bases as well (eg [google Scholar](http://scholar.google.com/)) as these may be sources of unpublished work and dissertations.  Because often non significant results are never published and wind up on google scholar, using these works in your analysis can help reduce publication bias.
 
+5. Remove duplicates.  [Mendeley](http://www.mendeley.com/) is particularly good at removing duplicates.  For a series of videos on using Mendeley [click here](http://www.youtube.com/user/DRPDParker?gl=UG&hl=en-GB)
 ###Gathering  Reference Search Results from Various Data Bases
 [Exporting From Database to Zotero (.ris)](http://www.youtube.com/watch?v=hRjFEJ6Z3EI&feature=youtu.be)    
 [Exporting From google Scholar to Zotero (.ris)](http://www.youtube.com/watch?v=wb5UeosAvwQ&feature=youtu.be)    
