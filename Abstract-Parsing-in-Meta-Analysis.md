@@ -12,6 +12,7 @@ The following programs are open source tools used in this tutorial: [Zotero](htt
 4. Make sure you gathered from non traditional data bases as well (eg [google Scholar](http://scholar.google.com/), [ProQuest Dissertations and Theses](http://www.proquest.com/en-US/catalogs/databases/detail/pqdt.shtml)) as these may be sources of unpublished work and dissertations.  Because often non significant results are never published and wind up on google scholar, using these types ofwork in your analysis can help reduce publication bias.
 
 5. Remove duplicates.  [Mendeley](http://www.mendeley.com/) is particularly good at removing duplicates.  For a series of videos on using Mendeley [click here](http://www.youtube.com/user/DRPDParker?gl=UG&hl=en-GB)
+
 ###Gathering  Reference Search Results from Various Data Bases
 [Exporting From Database to Zotero (.ris)](http://www.youtube.com/watch?v=hRjFEJ6Z3EI&feature=youtu.be)    
 [Exporting From google Scholar to Zotero (.ris)](http://www.youtube.com/watch?v=wb5UeosAvwQ&feature=youtu.be)    
