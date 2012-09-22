@@ -88,19 +88,8 @@ gantt_wrap(NEW, "code", facet.var="person")
 gantt_wrap(NEW, "code", facet.var="person", fill.var="person")
 #====
 
-theplot3 <- ggplot(NEW2, aes(colour=person)) +                                             
-    geom_vline(xintercept = seq(0, round(max(NEW2$end) -2), 5), colour="gray92",           
-       size = .025) +                                                                     
-    geom_vline(xintercept = seq(0, round(max(NEW2$end) -2), 25), colour="gray50",          
-       size = .05) +                                                                       
-    geom_segment(aes(x=start, xend=end, y=code, yend=code), size=2) +              
-    xlab("duration (words)") + opts(legend.position = "none") +                       
-    theme_bw() +                                                                           
-    scale_x_continuous(expand = c(0,0))+                                                   
-    opts(title = "Combined Codes") +                                         
-    opts(panel.background = theme_rect(fill=NA, col="black"))  
-
-gghorX(theplot3)
+gantt_wrap(NEW2, "code", facet.var="person")
+gantt_wrap(NEW2, "code",  fill.var="person")
 ```
 
 ###Gantt plots produced from the script above
