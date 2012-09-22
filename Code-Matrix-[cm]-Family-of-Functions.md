@@ -81,19 +81,7 @@ NEW2 <- cm2long(data.frame(dat.fill, dat.gantt[, c("start", "end")]),
     code.vars = qcv(terms="other refs"), no.code="nc")
 
 library(ggplot2)
-theplot <- ggplot(NEW, aes(colour=person)) +                                             
-    geom_vline(xintercept = seq(0, round(max(NEW$end) -2), 5), colour="gray92",           
-       size = .025) +                                                                     
-    geom_vline(xintercept = seq(0, round(max(NEW$end) -2), 25), colour="gray50",          
-       size = .05) +                                                                       
-    geom_segment(aes(x=start, xend=end, y=code, yend=code), size=2) +              
-    xlab("duration (words)") + opts(legend.position = "none") +                       
-    theme_bw() +                                                                           
-    scale_x_continuous(expand = c(0,0))+                                                   
-    opts(title = "Speech Duration (words)") +                                         
-    opts(panel.background = theme_rect(fill=NA, col="black"))  
-
-gghorX(theplot)
+gantt_wrap(NEW, "code", fill.var="person")
 #====
 
 theplot2 <- ggplot(NEW, aes(colour=person)) +                                             
