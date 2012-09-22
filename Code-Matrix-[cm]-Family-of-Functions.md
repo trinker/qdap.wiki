@@ -67,10 +67,10 @@ dat.fill <- cm_combine(dat.fill,
 
 #====
 #Using cm2long to make a Gantt plot 
-#First use gantt.plot with all codes and grouping variables
-dat.gantt <- with(dat.fill, gantt.plot(text, 
+#First use gantt with all codes and grouping variables
+dat.gantt <- with(dat.fill, gantt(text, 
     list(person, tot, act, sex, fam.aff, died, word.num, nm, 
-    sr, cr, spr, fce), plot = FALSE))
+    sr, cr, spr, fc, other, refs), plot = FALSE))
 
 #take just the last two columns (start end) and splice onto the filled
 #matrix data frame; use cm2long with codes to reshape the data
