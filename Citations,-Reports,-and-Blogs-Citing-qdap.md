@@ -1,6 +1,8 @@
 ## Papers
 
 - [The emergence of rhythmic strategies for clarifying speech](https://www.ucl.ac.uk/psychlangsci/research/speech/clear-speech-strategies/Publications/ISSP2014_HazanPettinato_full_paper_final_header.pdf)
+- [An overview of free software tools for general 
+data mining](http://bib.irb.hr/datoteka/699127.MIPRO_2014_final.pdf)
 
 ## Technical Reports
 
