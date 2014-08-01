@@ -8,7 +8,7 @@
 
 ## Presentations
 
-[Introduction to R](http://the-sra.org.uk/wp-content/uploads/introduction-to-r.pdf)
+- [Introduction to R](http://the-sra.org.uk/wp-content/uploads/introduction-to-r.pdf)
 
 ## Blogs
 
