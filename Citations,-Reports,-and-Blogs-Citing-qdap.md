@@ -1,0 +1,21 @@
+## Papers
+
+- [The emergence of rhythmic strategies for clarifying speech](https://www.ucl.ac.uk/psychlangsci/research/speech/clear-speech-
+
+strategies/Publications/ISSP2014_HazanPettinato_full_paper_final_header.pdf)
+
+## Technical Reports
+
+- [New Media Solutions in Nonproliferation and Arms Control: Opportunities and Challenges]
+
+(http://cns.miis.edu/opapers/pdfs/140204_new_media_online_societal_verification.pdf) 
+
+## Blogs
+
+- [Mining the last French presidential debate](http://rformining.blogspot.com/2013_05_01_archive.html
+- [de]Coding Advocacy: An Introduction to Informatic Analyses of Oral Argument[](http://patellis.wordpress.com/2014/05/06/decoding-advocacy-an-
+
+introduction-to-informatic-analyses-of-oral-argument/)
+- [Texas Football Fan Sentiment Analysis During Valero Alamo Bowl](http://www.sixmanguru.com/texas-football-fan-sentiment-analysis-during-valero-alamo-
+
+bowl/)
