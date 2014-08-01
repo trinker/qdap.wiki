@@ -6,6 +6,10 @@
 
 - [New Media Solutions in Nonproliferation and Arms Control: Opportunities and Challenges](http://cns.miis.edu/opapers/pdfs/140204_new_media_online_societal_verification.pdf)     
 
+## Presentations
+
+[Introduction to R](http://the-sra.org.uk/wp-content/uploads/introduction-to-r.pdf)
+
 ## Blogs
 
 - [Mining the last French presidential debate](http://rformining.blogspot.com/2013_05_01_archive.html)     
