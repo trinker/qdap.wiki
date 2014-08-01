@@ -14,4 +14,5 @@
 
 - [Mining the last French presidential debate](http://rformining.blogspot.com/2013_05_01_archive.html)     
 - [(de)Coding Advocacy: An Introduction to Informatic Analyses of Oral Argument](http://patellis.wordpress.com/2014/05/06/decoding-advocacy-an-introduction-to-informatic-analyses-of-oral-argument/)    
-- [Texas Football Fan Sentiment Analysis During Valero Alamo Bowl](http://www.sixmanguru.com/texas-football-fan-sentiment-analysis-during-valero-alamo-bowl/)
+- [Texas Football Fan Sentiment Analysis During Valero Alamo Bowl](http://www.sixmanguru.com/texas-football-fan-sentiment-analysis-during-valero-alamo-bowl/)   
+- [Sentiment Analysis of NBA AllStar 2014](http://www.lanqiumei.com/blog/sentiment-analysis-of-nba-allstar-2014/)
