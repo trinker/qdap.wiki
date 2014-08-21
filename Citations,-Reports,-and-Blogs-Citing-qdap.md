@@ -6,7 +6,11 @@ data mining](http://bib.irb.hr/datoteka/699127.MIPRO_2014_final.pdf)
 
 ## Technical Reports
 
-- [New Media Solutions in Nonproliferation and Arms Control: Opportunities and Challenges](http://cns.miis.edu/opapers/pdfs/140204_new_media_online_societal_verification.pdf)     
+- [New Media Solutions in Nonproliferation and Arms Control: Opportunities and Challenges](http://cns.miis.edu/opapers/pdfs/140204_new_media_online_societal_verification.pdf)   
+
+## Dissertations
+
+- [Environment, Development, and Citizenship: Narrative Processes as Environmental Revolution and Political Change in Post-colonial Trinidad & Tobago](http://deepblue.lib.umich.edu/bitstream/handle/2027.42/97806/degannes_1.pdf?sequence=1)  
 
 ## Presentations
 
