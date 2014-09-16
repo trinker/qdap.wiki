@@ -18,6 +18,7 @@ data mining](http://bib.irb.hr/datoteka/699127.MIPRO_2014_final.pdf)
 
 ## Blogs
 
+- [What mining my own emails told me about myself](http://www.runzemc.com/2014/09/what-mining-my-own-emails-told-me-about-myself.html)
 - [How unreadable are James Joyce's novels?](http://www.statslife.org.uk/culture/1572-how-unreadable-are-james-joyce-s-novels)
 - [Counting Questions in Vialogues Conversations](http://edlab.tc.columbia.edu/index.php?q=node/11273)
 - [Statistics meets rhetoric: A text analysis of "I Have a Dream" in R](http://blog.analyzestuff.com/2014/01/statistics-meets-rhetoric-text-analysis.html)
