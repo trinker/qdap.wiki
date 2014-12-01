@@ -15,7 +15,8 @@
 
 ## Presentations
 
-- [Introduction to R](http://the-sra.org.uk/wp-content/uploads/introduction-to-r.pdf)
+- [Introduction to R](http://the-sra.org.uk/wp-content/uploads/introduction-to-r.pdf)    
+- [Monitoring Data Consistency in OpenStreetMap Using Its Spatial Features and Tags Semantics](https://sotm-eu.org/slides/59.pdf)    
 
 ## Blogs
 
