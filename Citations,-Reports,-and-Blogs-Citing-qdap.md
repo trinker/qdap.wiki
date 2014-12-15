@@ -30,4 +30,5 @@
 - [Texas Football Fan Sentiment Analysis During Valero Alamo Bowl](http://www.sixmanguru.com/texas-football-fan-sentiment-analysis-during-valero-alamo-bowl/)   
 - [Sentiment Analysis of NBA AllStar 2014](http://www.lanqiumei.com/blog/sentiment-analysis-of-nba-allstar-2014/)
 - [Hola, me llamo R: Spell Check for R](http://learningdata.wordpress.com/2014/10/27/hola-me-llamo-r/)    
-- [Data Exploratory](https://rpubs.com/chengjiun/41371)
+- [Data Exploratory](https://rpubs.com/chengjiun/41371)    
+- [Where Are Those Knights?](http://translate.google.com/translate?hl=en&sl=es&u=http://www.datanalytics.com/2014/12/11/donde-estan-aquellos-caballeros-andantes/&prev=search)
