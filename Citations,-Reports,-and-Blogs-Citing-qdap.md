@@ -8,11 +8,12 @@
 ## Books
 
 - [Advances in Intelligent Data Analysis XIII](https://books.google.com/books?id=Bb0UBQAAQBAJ&pg=PA220&lpg=PA220&dq=qdap+polarity&source=bl&ots=rG6vVDdmGS&sig=nVe_7U23xl_dl_aYm6q8BD9MtXw&hl=en&sa=X&ei=WvrKVOq4D4q-ggTuvYD4Bg&ved=0CEgQ6AEwBzgU#v=onepage&q=qdap%20polarity&f=false)    
+- [Social Media Mining with R](https://books.google.com/books?id=YggqAwAAQBAJ&pg=PT134&lpg=PT134&dq=qdap+polarity&source=bl&ots=8KxhoXkL5r&sig=mW6m60cScxT_e0eKCA8H-XEyRY4&hl=en&sa=X&ei=WvrKVOq4D4q-ggTuvYD4Bg&ved=0CFIQ6AEwCTgU#v=onepage&q=qdap%20polarity&f=false)
 
 ## Technical Reports
 
 - [New Media Solutions in Nonproliferation and Arms Control: Opportunities and Challenges](http://cns.miis.edu/opapers/pdfs/140204_new_media_online_societal_verification.pdf)   
-- [Social Media Mining with R](https://books.google.com/books?id=YggqAwAAQBAJ&pg=PT134&lpg=PT134&dq=qdap+polarity&source=bl&ots=8KxhoXkL5r&sig=mW6m60cScxT_e0eKCA8H-XEyRY4&hl=en&sa=X&ei=WvrKVOq4D4q-ggTuvYD4Bg&ved=0CFIQ6AEwCTgU#v=onepage&q=qdap%20polarity&f=false)
+
     
 ## Dissertations
 
