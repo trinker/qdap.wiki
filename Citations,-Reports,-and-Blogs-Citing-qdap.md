@@ -12,7 +12,8 @@
 ## Technical Reports
 
 - [New Media Solutions in Nonproliferation and Arms Control: Opportunities and Challenges](http://cns.miis.edu/opapers/pdfs/140204_new_media_online_societal_verification.pdf)   
-
+- [Social Media Mining with R](https://books.google.com/books?id=YggqAwAAQBAJ&pg=PT134&lpg=PT134&dq=qdap+polarity&source=bl&ots=8KxhoXkL5r&sig=mW6m60cScxT_e0eKCA8H-XEyRY4&hl=en&sa=X&ei=WvrKVOq4D4q-ggTuvYD4Bg&ved=0CFIQ6AEwCTgU#v=onepage&q=qdap%20polarity&f=false)
+    
 ## Dissertations
 
 - [Environment, Development, and Citizenship: Narrative Processes as Environmental Revolution and Political Change in Post-colonial Trinidad & Tobago](http://deepblue.lib.umich.edu/bitstream/handle/2027.42/97806/degannes_1.pdf?sequence=1)  
