@@ -3,7 +3,8 @@
 - [The Emergence of Rhythmic Strategies for Clarifying Speech](https://www.ucl.ac.uk/psychlangsci/research/speech/clear-speech-strategies/Publications/ISSP2014_HazanPettinato_full_paper_final_header.pdf)
 - [An Overview of Free Software Tools for General Data Mining](http://bib.irb.hr/datoteka/699127.MIPRO_2014_final.pdf)    
 - [Hands-On Data Science with R Text Mining](http://handsondatascience.com/TextMiningO.pdf)
-- ["PubMed Commons": Description and Analysis of PubMed's new commenting system](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=62&cad=rja&uact=8&ved=0CCIQFjABODw&url=http%3A%2F%2Fwww.bibliometrie-pf.de%2Farticle%2Fview%2F204%2F262&ei=D8d2VNboMOPGsQTKooCQBQ&usg=AFQjCNHZQbMjhlh-lL41suUFPiAWES3Sbw&sig2=XSEuQWssAOehm-e09LzY7Q) 
+- ["PubMed Commons": Description and Analysis of PubMed's new commenting system](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=62&cad=rja&uact=8&ved=0CCIQFjABODw&url=http%3A%2F%2Fwww.bibliometrie-pf.de%2Farticle%2Fview%2F204%2F262&ei=D8d2VNboMOPGsQTKooCQBQ&usg=AFQjCNHZQbMjhlh-lL41suUFPiAWES3Sbw&sig2=XSEuQWssAOehm-e09LzY7Q)   
+- [Modeling the Dynamic Interrelationship Between Party Elites, Media Coverage, and Public Opinion During the Invisible Primary](http://www.mpsanet.org/Portals/0/2014_Noms/Toff.pdf)    
 
 ## Books
 
