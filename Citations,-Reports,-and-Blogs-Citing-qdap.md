@@ -39,4 +39,5 @@
 - [Hola, me llamo R: Spell Check for R](http://learningdata.wordpress.com/2014/10/27/hola-me-llamo-r/)    
 - [Data Exploratory](https://rpubs.com/chengjiun/41371)    
 - [Where Are Those Knights?](http://translate.google.com/translate?hl=en&sl=es&u=http://www.datanalytics.com/2014/12/11/donde-estan-aquellos-caballeros-andantes/&prev=search)    
-- [Natural Language Processing in R: Duquesne Economic Senior Theses](http://www.stevebronder.com/news/2015/1/20/31tdz8ptrqvupxtzzdlb6nlgolvjnd)
+- [Natural Language Processing in R: Duquesne Economic Senior Theses](http://www.stevebronder.com/news/2015/1/20/31tdz8ptrqvupxtzzdlb6nlgolvjnd)    
+- [Deleted congressional tweets: the R code](http://kateto.net/2015/03/deleted-congressional-tweets-the-r-code/)    
