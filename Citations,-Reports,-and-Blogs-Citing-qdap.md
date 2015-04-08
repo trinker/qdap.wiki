@@ -13,7 +13,8 @@
 
 ## Technical Reports
 
-- [New Media Solutions in Nonproliferation and Arms Control: Opportunities and Challenges](http://cns.miis.edu/opapers/pdfs/140204_new_media_online_societal_verification.pdf)   
+- [New Media Solutions in Nonproliferation and Arms Control: Opportunities and Challenges](http://cns.miis.edu/opapers/pdfs/140204_new_media_online_societal_verification.pdf)    
+- [Determing Trustworthiness in E-Commerce Customer Reviews](http://ltrc.iiit.ac.in/icon/2014/proceedings/File28-p102.pdf)    
 
     
 ## Dissertations
