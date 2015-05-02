@@ -42,4 +42,5 @@
 - [Where Are Those Knights?](http://translate.google.com/translate?hl=en&sl=es&u=http://www.datanalytics.com/2014/12/11/donde-estan-aquellos-caballeros-andantes/&prev=search)    
 - [Natural Language Processing in R: Duquesne Economic Senior Theses](http://www.stevebronder.com/news/2015/1/20/31tdz8ptrqvupxtzzdlb6nlgolvjnd)    
 - [Deleted congressional tweets: the R code](http://kateto.net/2015/03/deleted-congressional-tweets-the-r-code/)    
-- [It's All in the Fine Print: Understanding Drug Commercials](http://emperitas.com/fine-print-understanding-drug-commercials/)   
+- [It's All in the Fine Print: Understanding Drug Commercials](http://emperitas.com/fine-print-understanding-drug-commercials/)      
+- [Text Analytics Part VII – Sentiment Analysis using R](http://www.analyticskhoj.com/data-mining/text-analytics-part-vii-sentiment-analysis-using-r/)    
