@@ -1,5 +1,6 @@
 ## Papers
 
+- [Socially Driven News Recommendation](http://arxiv.org/pdf/1506.01743.pdf)
 - [The Emergence of Rhythmic Strategies for Clarifying Speech](https://www.ucl.ac.uk/psychlangsci/research/speech/clear-speech-strategies/Publications/ISSP2014_HazanPettinato_full_paper_final_header.pdf)
 - [An Overview of Free Software Tools for General Data Mining](http://bib.irb.hr/datoteka/699127.MIPRO_2014_final.pdf)    
 - [Hands-On Data Science with R Text Mining](http://handsondatascience.com/TextMiningO.pdf)
