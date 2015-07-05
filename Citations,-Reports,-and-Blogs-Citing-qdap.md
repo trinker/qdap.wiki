@@ -1,5 +1,7 @@
 ## Papers
 
+- [Democratization and Linguistic Complexity: The Effect of Franchise Extension on Parliamentary
+Discourse, 1832–1915](http://www.people.fas.harvard.edu/~spirling/documents/complexity.pdf)    
 - [Determing Trustworthiness in E-Commerce Customer Reviews](http://ltrc.iiit.ac.in/icon/2014/proceedings/File28-p102.pdf)    
 - [Socially Driven News Recommendation](http://arxiv.org/pdf/1506.01743.pdf)
 - [The Emergence of Rhythmic Strategies for Clarifying Speech](https://www.ucl.ac.uk/psychlangsci/research/speech/clear-speech-strategies/Publications/ISSP2014_HazanPettinato_full_paper_final_header.pdf)
