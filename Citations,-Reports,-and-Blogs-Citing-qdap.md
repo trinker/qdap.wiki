@@ -1,5 +1,6 @@
 ## Papers
 
+- [Determing Trustworthiness in E-Commerce Customer Reviews](http://ltrc.iiit.ac.in/icon/2014/proceedings/File28-p102.pdf)    
 - [Socially Driven News Recommendation](http://arxiv.org/pdf/1506.01743.pdf)
 - [The Emergence of Rhythmic Strategies for Clarifying Speech](https://www.ucl.ac.uk/psychlangsci/research/speech/clear-speech-strategies/Publications/ISSP2014_HazanPettinato_full_paper_final_header.pdf)
 - [An Overview of Free Software Tools for General Data Mining](http://bib.irb.hr/datoteka/699127.MIPRO_2014_final.pdf)    
