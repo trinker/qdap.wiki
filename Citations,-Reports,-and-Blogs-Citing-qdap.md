@@ -29,6 +29,7 @@ Discourse, 1832–1915](http://www.people.fas.harvard.edu/~spirling/documents/co
 
 ## Presentations
 
+- [Text Mining in R](http://www.bnosac.be/index.php/blog/51-r-text-mining)
 - [Introduction to R](http://the-sra.org.uk/wp-content/uploads/introduction-to-r.pdf)    
 - [Monitoring Data Consistency in OpenStreetMap Using Its Spatial Features and Tags Semantics](https://sotm-eu.org/slides/59.pdf)    
 
