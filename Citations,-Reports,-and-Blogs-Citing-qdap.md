@@ -57,3 +57,5 @@ Discourse, 1832–1915](http://www.people.fas.harvard.edu/~spirling/documents/co
 - [How are you feeling..? – Election 2015 07 May 15](http://www.mango-solutions.com/wp/2015/05/how-are-you-feeling/)   
 - [Deleted congressional tweets: the R code](http://kateto.net/2015/03/deleted-congressional-tweets-the-r-code/)     
 - [Finding Spatial Patterns in Twitter using ArcGIS, Python, and R](http://womendatascientistsdc.com/author/mnfost/)     
+- [It’s all in the fine print: Understanding Drug Commercials](http://emperitas.com/its-all-in-the-fine-print-understanding-drug-commercials/)    
+
