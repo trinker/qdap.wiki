@@ -52,4 +52,5 @@ Discourse, 1832–1915](http://www.people.fas.harvard.edu/~spirling/documents/co
 - [Deleted congressional tweets: the R code](http://kateto.net/2015/03/deleted-congressional-tweets-the-r-code/)    
 - [It's All in the Fine Print: Understanding Drug Commercials](http://emperitas.com/fine-print-understanding-drug-commercials/)      
 - [Text Analytics Part VII – Sentiment Analysis using R](http://www.analyticskhoj.com/data-mining/text-analytics-part-vii-sentiment-analysis-using-r/)    
-- [How are you feeling..? – Election 2015 07 May 15](http://www.mango-solutions.com/wp/2015/05/how-are-you-feeling/)    
+- [How are you feeling..? – Election 2015 07 May 15](http://www.mango-solutions.com/wp/2015/05/how-are-you-feeling/)   
+- [Deleted congressional tweets: the R code](http://kateto.net/2015/03/deleted-congressional-tweets-the-r-code/)     
