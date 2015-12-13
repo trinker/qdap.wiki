@@ -37,8 +37,8 @@ Discourse, 1832–1915](http://www.people.fas.harvard.edu/~spirling/documents/co
 
 ## Blogs
 
-- [Natural Language Processing in R: Duquesne Economic Senior Theses](http://www.stevebronder.com/news/2015/1/20/31tdz8ptrqvupxtzzdlb6nlgolvjnd)
-- [How to Search PubMed with RISmed package in R](http://datascienceplus.com/search-pubmed-with-rismed/)      
+- [How to Search PubMed with RISmed package in R](http://datascienceplus.com/search-pubmed-with-rismed/)   
+- [Natural Language Processing in R: Duquesne Economic Senior Theses](http://www.stevebronder.com/news/2015/1/20/31tdz8ptrqvupxtzzdlb6nlgolvjnd)     
 - [What mining my own emails told me about myself](http://www.runzemc.com/2014/09/what-mining-my-own-emails-told-me-about-myself.html)
 - [How unreadable are James Joyce's novels?](http://www.statslife.org.uk/culture/1572-how-unreadable-are-james-joyce-s-novels)
 - [Counting Questions in Vialogues Conversations](http://edlab.tc.columbia.edu/index.php?q=node/11273)
