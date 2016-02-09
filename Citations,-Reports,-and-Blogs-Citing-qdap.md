@@ -1,5 +1,6 @@
 ## Papers
 
+- [Resampling Approaches to Improve News Importance Prediction](https://www.researchgate.net/profile/Nuno_Moniz/publication/281935038_Resampling_approaches_to_improve_news_importance_prediction/links/55feb62d08aec948c4f29f9f.pdf)
 - [Quantifying Mood, Content and Dynamics of Health Forums](http://dl.acm.org/citation.cfm?id=2843379)
 - [When Less Can Be More: Dual Task Effects on Speech Fluency](http://mindmodeling.org/cogsci2015/papers/0116/paper0116.pdf)
 - [Vowel Space Area in Later Childhood and Adolescence: Effects of Age, Sex and Ease of Communication](http://www.sciencedirect.com/science/article/pii/S0095447015000522)
