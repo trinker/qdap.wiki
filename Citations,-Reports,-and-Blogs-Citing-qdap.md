@@ -39,7 +39,7 @@ Discourse, 1832–1915](http://www.people.fas.harvard.edu/~spirling/documents/co
 
 ## Blogs
 
--[Forecasting Votes in Hellerstedt](https://empiricalscotus.wordpress.com/2016/03/04/forecasting-votes-in-hellerstedt)
+- [Forecasting Votes in Hellerstedt](https://empiricalscotus.wordpress.com/2016/03/04/forecasting-votes-in-hellerstedt)
 - [What do they think?: An opinion mining Shiny web application](http://www.infofarm.be/articles/what-do-they-think-opinion-mining-shiny-web-application)
 - [How to Search PubMed with RISmed package in R](http://datascienceplus.com/search-pubmed-with-rismed/)   
 - [Natural Language Processing in R: Duquesne Economic Senior Theses](http://www.stevebronder.com/news/2015/1/20/31tdz8ptrqvupxtzzdlb6nlgolvjnd)     
