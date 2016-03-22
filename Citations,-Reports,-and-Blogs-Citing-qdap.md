@@ -1,6 +1,7 @@
 ## Papers
 
--[Consumer Reviews for Market Structure Analysis: A Text Mining Approach](http://www.indianjournals.com/ijor.aspx?target=ijor:lbsjmr&volume=13&issue=1&article=005)
+- [Classification with Unstructured Predictors and an Application to Sentiment Analysis](http://www.tandfonline.com.gate.lib.buffalo.edu/doi/pdf/10.1080/01621459.2015.1089771)
+- [Consumer Reviews for Market Structure Analysis: A Text Mining Approach](http://www.indianjournals.com/ijor.aspx?target=ijor:lbsjmr&volume=13&issue=1&article=005)
 - [Crime Prediction Using Twitter Sentiment and Weather](http://ieeexplore.ieee.org.gate.lib.buffalo.edu/xpls/abs_all.jsp?arnumber=7117012)
 - [Noisy Candidates and Informative Politicians: Analyzing Changes in Tweet Behavior Using Tweet Quality Assessment Framework](https://www.ideals.illinois.edu/bitstream/handle/2142/89318/Tanupabrungsun235.pdf?sequence=1)    
 - [Resampling Approaches to Improve News Importance Prediction](https://www.researchgate.net/profile/Nuno_Moniz/publication/281935038_Resampling_approaches_to_improve_news_importance_prediction/links/55feb62d08aec948c4f29f9f.pdf)
