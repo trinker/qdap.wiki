@@ -1,6 +1,6 @@
 ## Papers
 
-- [Classification with Unstructured Predictors and an Application to Sentiment Analysis](http://www.tandfonline.com.gate.lib.buffalo.edu/doi/pdf/10.1080/01621459.2015.1089771)
+- [Classification with Unstructured Predictors and an Application to Sentiment Analysis](http://amstat.tandfonline.com/doi/abs/10.1080/01621459.2015.1089771#.VzdFJYQrJD8)
 - [Consumer Reviews for Market Structure Analysis: A Text Mining Approach](http://www.indianjournals.com/ijor.aspx?target=ijor:lbsjmr&volume=13&issue=1&article=005)
 - [Crime Prediction Using Twitter Sentiment and Weather](http://ieeexplore.ieee.org.gate.lib.buffalo.edu/xpls/abs_all.jsp?arnumber=7117012)
 - [Noisy Candidates and Informative Politicians: Analyzing Changes in Tweet Behavior Using Tweet Quality Assessment Framework](https://www.ideals.illinois.edu/bitstream/handle/2142/89318/Tanupabrungsun235.pdf?sequence=1)    
@@ -43,6 +43,7 @@ Discourse, 1832–1915](http://www.people.fas.harvard.edu/~spirling/documents/co
 
 ## Blogs
 
+- [Function in R for Word and Line Count Table](http://www.levibrackman.com/2016/05/01/function-r-word-line-count-table/)
 - [Forecasting Votes in Hellerstedt](https://empiricalscotus.wordpress.com/2016/03/04/forecasting-votes-in-hellerstedt)
 - [What do they think?: An opinion mining Shiny web application](http://www.infofarm.be/articles/what-do-they-think-opinion-mining-shiny-web-application)
 - [How to Search PubMed with RISmed package in R](http://datascienceplus.com/search-pubmed-with-rismed/)   
