@@ -43,6 +43,7 @@ Discourse, 1832–1915](http://www.people.fas.harvard.edu/~spirling/documents/co
 
 ## Blogs
 
+- [Sentiment Analysis and The “Black Lives Matter” Movement](https://scholarblogs.emory.edu/clioviz/2016/05/31/sentiment-analysis-and-the-movement/)
 - [Red Campus, Blue Campus](http://collegestats.org/explore/red-campus-blue-campus/) 
 - [Text Mining in R - Part 6](http://www.askanalytics.in/2016/05/text-mining-in-r-part-6.html)
 - [Function in R for Word and Line Count Table](http://www.levibrackman.com/2016/05/01/function-r-word-line-count-table/)
