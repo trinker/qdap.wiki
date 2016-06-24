@@ -43,6 +43,7 @@ Discourse, 1832–1915](http://www.people.fas.harvard.edu/~spirling/documents/co
 
 ## Blogs
 
+- [How to parse Evernote export files (.enex) using R](https://scriptsandstatistics.wordpress.com/2016/05/27/how-to-parse-evernote-export-files-enex-using-r/)
 - [Sentiment Analysis and The “Black Lives Matter” Movement](https://scholarblogs.emory.edu/clioviz/2016/05/31/sentiment-analysis-and-the-movement/)
 - [Red Campus, Blue Campus](http://collegestats.org/explore/red-campus-blue-campus/) 
 - [Text Mining in R - Part 6](http://www.askanalytics.in/2016/05/text-mining-in-r-part-6.html)
