@@ -23,7 +23,8 @@ Discourse, 1832–1915](http://www.people.fas.harvard.edu/~spirling/documents/co
 ## Books
 
 - [Advances in Intelligent Data Analysis XIII](https://books.google.com/books?id=Bb0UBQAAQBAJ&pg=PA220&lpg=PA220&dq=qdap+polarity&source=bl&ots=rG6vVDdmGS&sig=nVe_7U23xl_dl_aYm6q8BD9MtXw&hl=en&sa=X&ei=WvrKVOq4D4q-ggTuvYD4Bg&ved=0CEgQ6AEwBzgU#v=onepage&q=qdap%20polarity&f=false)    
-- [Social Media Mining with R](https://books.google.com/books?id=YggqAwAAQBAJ&pg=PT134&lpg=PT134&dq=qdap+polarity&source=bl&ots=8KxhoXkL5r&sig=mW6m60cScxT_e0eKCA8H-XEyRY4&hl=en&sa=X&ei=WvrKVOq4D4q-ggTuvYD4Bg&ved=0CFIQ6AEwCTgU#v=onepage&q=qdap%20polarity&f=false)
+- [Social Media Mining with R](https://books.google.com/books?id=YggqAwAAQBAJ&pg=PT134&lpg=PT134&dq=qdap+polarity&source=bl&ots=8KxhoXkL5r&sig=mW6m60cScxT_e0eKCA8H-XEyRY4&hl=en&sa=X&ei=WvrKVOq4D4q-ggTuvYD4Bg&ved=0CFIQ6AEwCTgU#v=onepage&q=qdap%20polarity&f=false)    
+- [Forecasting Canadian Elections Using Twitter](http://link.springer.com/chapter/10.1007%2F978-3-319-34111-8_24)
 
 ## Technical Reports
 
