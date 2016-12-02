@@ -1,6 +1,7 @@
 ## Papers
 
 - [Exploring Social Representations of Adapting to Climate Change Using Topic Modeling and Bayesian Networks](http://www.ecologyandsociety.org/vol21/iss4/art16/ES-2016-8778.pdf)    
+- [Gender Prediction Methods Based on First Names with genderizeR](https://journal.r-project.org/archive/2016-1/RJ-2016-1.pdf)    
 - [Digital arts: Visibility and positioning A Franco-German comparison](https://translate.googleusercontent.com/translate_c?depth=1&hl=en&prev=search&rurl=translate.google.com&sl=fr&u=http://archivesic.ccsd.cnrs.fr/sic_01326766/document&usg=ALkJrhgd_Tig3Xi3jQvQxFk6ARxnIvWAJA)    
 - [A Study of the Acquisition of Competitive Information in Business Simulations](https://journals.tdl.org/absel/index.php/absel/article/viewFile/3028/2976)    
 - [The Dynamics of Emotions in Online Interactions](https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.sg.ethz.ch/media/publication_files/160059.full.pdf&ved=0ahUKEwijjOPZ4eHOAhVJImMKHeY5A2w4ChAWCBowAA&usg=AFQjCNGPZ2z86GJklUQNpTYQDw6B0umsbA&sig2=z4OO-nLhw0UhHDl9gWh7lA)    
