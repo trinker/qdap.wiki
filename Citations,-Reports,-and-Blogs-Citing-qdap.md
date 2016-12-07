@@ -49,6 +49,7 @@ Discourse, 1832–1915](http://www.people.fas.harvard.edu/~spirling/documents/co
 
 ## Blogs
 
+- [Make Text Mining Great Again](http://r-datameister.blogspot.com/2016/11/make-text-mining-great-again.html)    
 - [Trump and Clinton Speeches, Step 2: Trump is a Negative Sophomore and Clinton is a positive one!](https://www.opendatascience.com/blog/trump-and-clinton-speeches-step-2-trump-is-a-negative-sophomore-and-clinton-is-a-positive-one/)    
 - [How to parse Evernote export files (.enex) using R](https://scriptsandstatistics.wordpress.com/2016/05/27/how-to-parse-evernote-export-files-enex-using-r/)
 - [Sentiment Analysis and The “Black Lives Matter” Movement](https://scholarblogs.emory.edu/clioviz/2016/05/31/sentiment-analysis-and-the-movement/)
