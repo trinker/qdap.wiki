@@ -1,5 +1,6 @@
 ## Papers
 
+- [Does working memory enhance or interfere with speech fluency in adults who do and do not stutter? Evidence from a dual-task paradigm](http://jslhr.pubs.asha.org/article.aspx?articleid=2522401)    
 - [Exploring Social Representations of Adapting to Climate Change Using Topic Modeling and Bayesian Networks](http://www.ecologyandsociety.org/vol21/iss4/art16/ES-2016-8778.pdf)    
 - [Gender Prediction Methods Based on First Names with genderizeR](https://journal.r-project.org/archive/2016-1/RJ-2016-1.pdf)    
 - [Digital arts: Visibility and positioning A Franco-German comparison](https://translate.googleusercontent.com/translate_c?depth=1&hl=en&prev=search&rurl=translate.google.com&sl=fr&u=http://archivesic.ccsd.cnrs.fr/sic_01326766/document&usg=ALkJrhgd_Tig3Xi3jQvQxFk6ARxnIvWAJA)    
