@@ -1,5 +1,6 @@
 ## Papers
 
+- [Fighting fire with fire: Mainstream adoption of the populist political style in the 2014 Europe debates between Nick Clegg and Nigel Farage](http://journals.sagepub.com/doi/abs/10.1177/1369148117715646?journalCode=bpia)    
 - [Does working memory enhance or interfere with speech fluency in adults who do and do not stutter? Evidence from a dual-task paradigm](http://jslhr.pubs.asha.org/article.aspx?articleid=2522401)    
 - [Exploring Social Representations of Adapting to Climate Change Using Topic Modeling and Bayesian Networks](http://www.ecologyandsociety.org/vol21/iss4/art16/ES-2016-8778.pdf)    
 - [Gender Prediction Methods Based on First Names with genderizeR](https://journal.r-project.org/archive/2016-1/RJ-2016-1.pdf)    
