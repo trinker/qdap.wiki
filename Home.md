@@ -6,6 +6,6 @@ Welcome to the `qdap` wiki.
 
 ### [Citations, Reports, and Blogs Citing `qdap`](https://github.com/trinker/qdap/wiki/Citations,-Reports,-and-Blogs-Citing-qdap)
 
-###Extending `qdap`
+### Extending `qdap`
 
 [Abstract Parsing in Meta Analysis ](https://github.com/trinker/qdap/wiki/Abstract-Parsing-in-Meta-Analysis)
